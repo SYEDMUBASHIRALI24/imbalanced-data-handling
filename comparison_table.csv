@@ -1,0 +1,4 @@
+Approach,Accuracy,Precision (Fraud),Recall (Fraud),F1-Score (Fraud)
+"Baseline (Imbalanced, no fix)",0.9995,1.0,0.7727,0.8718
+class_weight='balanced',0.9775,0.0788,0.8636,0.1445
+SMOTE Oversampling,0.9883,0.1429,0.8636,0.2452
